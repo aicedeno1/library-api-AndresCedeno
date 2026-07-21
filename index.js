@@ -11,7 +11,7 @@ app.get('/', (req, res) => {
   res.json({
     mensaje: 'Biblioteca Digital ESPE',
     estudiante: 'Andres Cedeño',
-    nrc: '15456',
+    nrc: '30730',
     correo: 'cedeno.andres@espe.edu.ec'
   });
 });
