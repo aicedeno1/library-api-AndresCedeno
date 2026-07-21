@@ -50,7 +50,7 @@ describe('Pruebas de integración para los Endpoints de la API', () => {
     expect(response.body).toEqual({
       mensaje: 'Biblioteca Digital ESPE',
       estudiante: 'Andres Cedeño',
-      nrc: '10730',
+      nrc: '30730',
       correo: 'cedeno.andres@espe.edu.ec'
     });
   });
